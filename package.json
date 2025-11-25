@@ -1,0 +1,18 @@
+{
+  "name": "robot-simulator",
+  "version": "1.0.0",
+  "description": "A Robot Simulator that processes commands from a text file on a 5x5 grid",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js test-commands.txt"
+  },
+  "keywords": [
+    "robot",
+    "simulator",
+    "toy-robot"
+  ],
+  "author": "",
+  "license": "MIT"
+}
